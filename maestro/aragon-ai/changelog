@@ -1,3 +1,21 @@
+aragon-ai (2.1.21) stable; urgency=medium
+
+  * Aragon System checks (Claude, ChatGPT and the Aragon AI Chat): when
+    the Maestro had no network address on its LAN port, for example on a
+    network that did not give it one, the health check and the local
+    network check now show when this happened in the last 48 hours. At
+    such a time the Maestro page cannot be reached, even if a network
+    scan lists the box.
+  * Aragon System checks: the list of restarts now says how each start
+    began, for example the nightly restart at 04:00, so an unexpected
+    end later that day is no longer read as a problem at 04:00.
+  * Aragon AI Chat with cloud AI: troubleshooting answers look at the
+    time of the problem with more than one check, name a cause only when
+    the checks show it, and ask back when a detail of the question looks
+    wrong, for example an address that is not a home network address.
+
+ -- root <jens@proknx.com>  Sat, 28 Nov 2026 14:00:00 +0100
+
 aragon-ai (2.1.20) stable; urgency=medium
 
   * Aragon AI Chat with cloud AI: after the five rounds of checks, the
