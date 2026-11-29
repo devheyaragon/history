@@ -1,3 +1,32 @@
+aragon-ai (2.2.0) stable; urgency=medium
+
+  * Aragon AI Chat with cloud AI: troubleshooting questions are now
+    answered by an AI model chosen for troubleshooting. The chat picks it
+    by itself: when the first step of an answer is a check of the
+    Maestro, that model takes over for the rest of the answer. House
+    commands, the weather and other questions are answered as before.
+    While it looks into the Maestro, it does not switch anything; a
+    switching request in a new message works as usual.
+  * Aragon AI Chat: answers show "Aragon AI" instead of the technical
+    name of the AI model, and the long instructions at the top of each
+    chat are no longer shown.
+  * Aragon Control (the Aragon AI Chat and Remote Connect): when the
+    home's gateway cannot be reached, a command for lights, shutters,
+    heating or a scene is no longer reported as done. Nothing is sent,
+    and the answer says that the gateway cannot be reached.
+  * Aragon System checks: the error log check now reads the whole time
+    asked for. Before, with many log lines, the newest or the oldest
+    part could be missing, and a problem seemed to start or stop at the
+    wrong time. A message repeated many times now shows when it first
+    appeared, and is marked when it may have begun before that time.
+  * Aragon System checks: the list of restarts shows when the Maestro was
+    off between two starts, a gateway address outside the Maestro's
+    network is reported, files the installation itself rewrites are no
+    longer listed as changed by hand, and the load history is smaller,
+    so answers come faster.
+
+ -- root <jens@proknx.com>  Sun, 29 Nov 2026 16:00:00 +0100
+
 aragon-ai (2.1.21) stable; urgency=medium
 
   * Aragon System checks (Claude, ChatGPT and the Aragon AI Chat): when
