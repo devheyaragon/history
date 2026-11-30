@@ -1,3 +1,18 @@
+aragon-ai (2.2.1) stable; urgency=medium
+
+  * Aragon Control (the Aragon AI Chat and Remote Connect): homes whose
+    devices are connected in a custom way, without a gateway address on
+    the Maestro page, could no longer switch anything after 2.2.0. The
+    gateway check now only applies when a gateway address is set. It can
+    also be turned off with ARAGON_CONTROL_MCP_GATEWAY_CHECK=off in
+    /etc/aragon-control-mcp/aragon-control-mcp.env.
+  * Aragon AI Chat: with cloud AI, older chats no longer show the advice
+    to start a new chat. With the on-board AI it shows only for chats
+    from an earlier day; a chat page left open overnight no longer shows
+    it for new chats.
+
+ -- root <jens@proknx.com>  Mon, 30 Nov 2026 12:00:00 +0100
+
 aragon-ai (2.2.0) stable; urgency=medium
 
   * Aragon AI Chat with cloud AI: troubleshooting questions are now

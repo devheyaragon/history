@@ -1,3 +1,20 @@
+aragon-maestro (2.10.0) stable; urgency=low
+
+  * Maestro page menu: a new AI menu holds Aragon AI Chat, Talk to Home,
+    Cloud AI server and Aragon Control MCP. The System menu is shorter,
+    and Log out is now on the right, next to the language.
+  * New "Log out everywhere" in the System menu: every browser on every
+    device is logged out and has to log in again with the password, for
+    example when a phone that was logged in is lost.
+  * Aragon AI Chat is easier to find: it is also in the Help menu, and
+    the Troubleshoot section has a button that opens the chat to check
+    the Maestro, satellites, gateway and logs.
+  * Remote Connection: next to the Tailscale IP, the page now shows the
+    tailnet (and the account) the Maestro uses, so you know which tailnet
+    your phone or computer must join.
+
+ -- root <jens@proknx.com>  Mon, 30 Nov 2026 16:00:00 +0100
+
 aragon-maestro (2.9.2) stable; urgency=low
 
   * Login page: the hint now says that the username and password are
