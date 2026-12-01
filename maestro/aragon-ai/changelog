@@ -1,3 +1,38 @@
+aragon-ai (2.2.4) stable; urgency=medium
+
+  * Installs python3-pyfribidi in the background after the install. With
+    aragon-rhasspy-maestro 2.0.11, the window 'See what's heard' (menu
+    Voice control) shows Arabic right-to-left with joined letters.
+
+ -- root <jens@proknx.com>  Tue, 01 Dec 2026 15:30:00 +0100
+
+aragon-ai (2.2.3) stable; urgency=medium
+
+  * Aragon AI Chat with cloud AI: troubleshooting answers come about three
+    times faster (often half a minute instead of one and a half to two and
+    a half minutes). The checks of the Maestro now use a faster AI model
+    with the same findings. If the AI service no longer offers this model,
+    the chat goes on with the main AI model.
+
+ -- root <jens@proknx.com>  Tue, 01 Dec 2026 15:00:00 +0100
+
+aragon-ai (2.2.2) stable; urgency=medium
+
+  * Aragon System (troubleshooting): warns when a second Maestro is on
+    the same network (subnet). Only one Maestro per subnet is supported:
+    with two, satellites keep switching between them, and with Remote
+    Connect on both, one of them may no longer be reachable on the local
+    network. Such problems are difficult to find and fix.
+  * Aragon System checks: troubleshooting answers come faster. The
+    satellites are searched only once per answer (a check asked again
+    within a minute gives the same result, marked with its age), and the
+    configuration check lists the voices in one short line per language.
+  * Aragon AI Chat with cloud AI: the agent log shows, for each answer
+    round of the cloud AI, how long it took until the answer started and
+    in all, and the number of tokens used.
+
+ -- root <jens@proknx.com>  Tue, 01 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.2.1) stable; urgency=medium
 
   * Aragon Control (the Aragon AI Chat and Remote Connect): homes whose

@@ -1,3 +1,27 @@
+aragon-maestro (2.10.1) stable; urgency=low
+
+  * Troubleshoot section: the steps now go from the gentlest to the most
+    drastic: first restart the voice app, then let the Aragon AI Chat
+    check the system, and only then restart Aragon. A new button restarts
+    Aragon (after a confirmation), and a last step leads to Remote support.
+  * Troubleshoot section: the page now says that "start troubleshooting"
+    by voice restarts Aragon and all satellites straight away, without
+    asking.
+  * "Support access" is now called "Remote support" and has moved from the
+    System menu to the Help menu, next to Troubleshoot and the Aragon AI
+    Chat. On the page it now comes right after Troubleshoot, and its
+    messages link to Aragon Control MCP and Remote Connection. It now points to the Aragon AI Chat, which runs the same checks
+    without an external AI assistant. The Troubleshoot section now shows
+    whether these checks are available in the chat (they need Cloud AI and
+    are on in every new chat).
+  * Voice Control menu: "AI Assistant (Q&A)" is now called "Questions by
+    voice (Q&A)", so it is not mixed up with the Aragon AI Chat.
+    Troubleshoot is now in the Help menu only.
+  * Aragon Control MCP: the page and the Stop confirmation now say that
+    Cloud AI, and with it the Aragon AI Chat, also uses this service.
+
+ -- root <jens@proknx.com>  Tue, 01 Dec 2026 12:00:00 +0100
+
 aragon-maestro (2.10.0) stable; urgency=low
 
   * Maestro page menu: a new AI menu holds Aragon AI Chat, Talk to Home,

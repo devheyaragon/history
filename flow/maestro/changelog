@@ -1,3 +1,10 @@
+* 2026-12-01
+ - Troubleshooting by voice ("start troubleshooting"): the English answer
+   now says that the system is checked and restarted ("Okay, I will check
+   the system and restart, it will take a couple of minutes."), as the
+   German and French answers already did. Aragon and all satellites
+   restart, as before.
+
 * 2026-11-28
  - Jung SVS: roller shutters and awnings of type "UP / DOWN / STOP (State)"
    (ft_up_down_stop_feedback), the type current SVS software uses for them,
