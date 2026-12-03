@@ -1,3 +1,33 @@
+aragon-maestro (2.10.3) stable; urgency=medium
+
+  * Downloads of the voice application (flow), the voice assistant, their
+    version lists and the documentation start page: when the download
+    server does not deliver a file, for example because its bot protection
+    answers with a check page instead, the Maestro now gets the same file
+    from a second download server (Amazon S3). Before, installing the flow
+    or the voice assistant failed with "not available", and new versions
+    were not shown on the About page.
+  * Documentation start page: the download server's check page is no
+    longer saved as the start page.
+
+ -- root <jens@proknx.com>  Thu, 03 Dec 2026 15:55:40 +0100
+
+aragon-maestro (2.10.2) stable; urgency=low
+
+  * Aragon Control MCP and Remote support: the pages now name Mistral Vibe
+    (formerly Le Chat) together with Claude and ChatGPT as AI assistants
+    you can connect, and the owner password note says it is not your
+    Mistral, Claude or ChatGPT account password.
+  * Remote support, "What is shared": the page now says that, through an
+    external assistant, the information goes to that assistant's company,
+    for example to Mistral AI (based in the EU) for Mistral Vibe or to
+    Anthropic for Claude. Before, it named only Claude and Anthropic.
+  * Remote support, "Last access": an access by an external AI assistant
+    now shows "through an external AI assistant" instead of always
+    "through Claude", since the Maestro cannot tell which assistant it was.
+
+ -- root <jens@proknx.com>  Thu, 03 Dec 2026 12:00:00 +0100
+
 aragon-maestro (2.10.1) stable; urgency=low
 
   * Troubleshoot section: the steps now go from the gentlest to the most
