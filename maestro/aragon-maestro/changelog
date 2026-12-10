@@ -1,3 +1,11 @@
+aragon-maestro (2.10.4) stable; urgency=medium
+
+  * Security improvement: the companion dashboard now asks for the Maestro
+    login. Its address is unchanged. After the login on the Maestro page,
+    the dashboard opens without asking again.
+
+ -- root <jens@proknx.com>  Mon, 07 Dec 2026 18:00:00 +0100
+
 aragon-maestro (2.10.3) stable; urgency=medium
 
   * Downloads of the voice application (flow), the voice assistant, their

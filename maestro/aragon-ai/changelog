@@ -1,3 +1,60 @@
+aragon-ai (2.3.4) stable; urgency=medium
+
+  * Aragon System checks now include the Routines service: its state and
+    its warning and error lines can be asked for like the other services,
+    and the health check reports it when it is not running.
+  * Routines: an outside assistant that tries to write to a KNX group
+    address gets a plain explanation, without an internal reference.
+  * Routines speak in English, German or French, the Maestro's own
+    languages. Swedish is no longer a voice control language; it is still
+    understood and answered through Cloud AI.
+
+ -- root <jens@proknx.com>  Thu, 10 Dec 2026 16:00:00 +0100
+
+aragon-ai (2.3.3) stable; urgency=medium
+
+  * Routines in Aragon AI Chat: the chat now builds the routine in the
+    form the Maestro accepts at the first try, also uses commands the
+    Maestro understands when the device list is empty, and corrects the
+    routine by itself when the preview reports a problem.
+  * Questions that set up a routine use the faster AI model of the
+    troubleshooting checks and may use up to 8 tool steps (other questions
+    keep 5). If the AI service no longer offers that model, the chat goes
+    on with the main AI model.
+
+ -- root <jens@proknx.com>  Thu, 10 Dec 2026 14:00:00 +0100
+
+aragon-ai (2.3.2) stable; urgency=medium
+
+  * New, as a preview: Routines. In Aragon AI Chat with cloud AI, describe
+    an automation in your own words, for example "on workdays, open the
+    blinds in the bedroom at sunrise" or "when the table light is turned
+    on, say so on the kitchen satellite". The chat checks the names
+    against your installation, shows what it understood and saves the
+    routine only after you confirm it. Routines are listed, paused,
+    resumed and deleted from the chat.
+  * A routine starts at a time, at sunrise or sunset (with an offset and
+    earliest and latest times), when a device changes or passes a value,
+    on a KNX telegram or on a spoken phrase. It runs voice commands,
+    speaks on one or all satellites, or sends a command to a KNX device.
+    Routines run on the Maestro in Node-RED and keep working without
+    internet. A routine does not react to its own changes, and one that
+    runs too often in a short time pauses itself.
+  * With Support access on (Maestro page), an assistant such as Claude
+    can also set up routines, after signing in with the owner password,
+    at this address (the Remote Connect address with /aragon-routines):
+      https://<your Maestro address>/aragon-routines/mcp
+    It gets the same checks and the same confirmation step; it cannot
+    write to KNX group addresses directly.
+  * The sun times for the Maestro's location are published every day for
+    the routines.
+  * Aragon System setup check: when the download server does not answer
+    with the update files (some networks get a challenge page instead),
+    the check reads them from the download mirror. Mistral Vibe is named
+    among the assistants that need Remote Connect.
+
+ -- root <jens@proknx.com>  Wed, 09 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.2.4) stable; urgency=medium
 
   * Installs python3-pyfribidi in the background after the install. With
