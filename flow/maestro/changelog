@@ -1,3 +1,60 @@
+* 2026-12-12
+ - Voice training: the Maestro now learns new or renamed device names by
+   itself, for every gateway (also Jung SVS, Gira, KNX, IKEA, Eisbaer,
+   Youvi and Generic). Within about two minutes after a device name
+   changes, the words are compared with the last training, and the Maestro
+   trains only when they changed. "Train new words" is no longer needed
+   after setting up a gateway, but still works as before.
+ - ProServ, KNX IoT, Theben and Hue no longer train every 6 hours when
+   nothing changed (the voice control was busy for 15-30 s each time).
+ - No automatic training when the gateway returns no devices or far fewer
+   words than before (gateway not reachable); use "Train new words" then.
+ - The result of an automatic training is not spoken; it shows in the
+   watch window ("See what's heard") for the site "auto-training".
+ - KNX (all-KNX gateway): the Aragon KNX service is now the only way the
+   voice control talks to the KNX bus. The older KNX Ultimate nodes, used
+   before when the service was not running, were removed from the flow,
+   so the flow no longer needs the KNX Ultimate package. When the KNX
+   service is not running, KNX commands are not carried out and the
+   connection status shows KNX as not connected.
+
+* 2026-12-10
+ - Swedish removed as a voice control language: the unfinished Swedish texts,
+   word lists and sentences.ini links are gone; voice control stays in English,
+   German and French. Swedish is still understood and answered through
+   Cloud AI (language spoken at home).
+
+* 2026-12-08
+ - Custom devices: when the custom devices change (for example a new
+   virtual room such as "Living room 3" for a second satellite), the room
+   list for the satellites is now updated within a few seconds after
+   Deploy. Before, a new room was only taken over after a restart of
+   Node-RED or of the Maestro, and a satellite in that room did not
+   answer after the wake word (the LED stayed on). If you copied the
+   CUSTOM DEVICES group to your own tab before this version, connect
+   your "Save cutomrooms" node to a link out node pointing to the new
+   link "CUSTOM ROOMS CHANGED", or restart Node-RED after each change.
+ - Cloud AI: a command given to a satellite in a virtual room with a number
+   (for example "Living room 3") is now carried out in "Living room" when
+   supressTrailingNumberSiteId is on. Before, the Cloud AI named the room
+   "Living room 3", the voice recognition did not know it and the command
+   was not carried out. The virtual room is added to the voice recognition
+   at the next training (about 60 seconds after Node-RED starts).
+
+* 2026-12-04
+ - Voice: your own sentences can now start your own Node-RED flows. When
+   the Maestro does not understand a sentence as a command (for example
+   "charge my car"), it is compared with the sentences in the global
+   context variable "customKeywords", for example
+   {"my-flow": {"phrases": ["charge my car"], "mode": "claim"}}. The whole
+   sentence must match; upper or lower case and punctuation do not matter.
+   On a match, the message goes to the new link "CUSTOM_KEYWORD_OUT (API)"
+   and to the MQTT topic "aragon/voice/keyword". With "claim" the sentence
+   is not handled further; with "continue" it is also handled as before.
+ - The example keywords in the ROUTING node ("MY CUSTOM KEYWORD") were
+   removed. Keywords added to that list in the ROUTING node no longer
+   work: put them in "customKeywords" instead.
+
 * 2026-12-01
  - Troubleshooting by voice ("start troubleshooting"): the English answer
    now says that the system is checked and restarted ("Okay, I will check
