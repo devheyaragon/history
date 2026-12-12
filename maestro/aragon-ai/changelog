@@ -1,3 +1,35 @@
+aragon-ai (2.3.6) stable; urgency=medium
+
+  * Routines in the Aragon AI chat: a request for a routine now always goes
+    to the routines model once the chat starts working on a routine, also
+    when it first looked up the rooms, and the reply to a preview ("yes" in
+    any language) goes there too.
+  * Routines: a routine is saved only after the user has answered its
+    preview; it can no longer be saved in the same answer as the preview.
+  * Routines: spoken texts keep the user's own words. The preview warns
+    when this Maestro has no voice for that language, and a text in the
+    language spoken at home is now spoken with that language's voice.
+  * Routines: "days" given as a word (for example "workdays") gets one
+    clear message instead of one per letter.
+  * The package README describes what the package installs.
+
+ -- root <jens@proknx.com>  Sat, 12 Dec 2026 12:00:00 +0100
+
+aragon-ai (2.3.5) stable; urgency=medium
+
+  * Routines: a routine that switches one named light (for example "turn
+    on the Sofa light in the Living Room") now ignores only that light's
+    own change right after it acts, no longer every light of the room.
+  * Cloud AI voices: voices whose name has an accented letter (for example
+    the Portuguese (Portugal) voice tugão) are listed and can be installed.
+  * Web search: the search bridge behind the chat's web search accepts
+    connections only from the Maestro itself.
+  * Upgrade log: no "SearXNG: generated secret key." line when the search
+    settings are kept.
+  * Package README describes what the package installs.
+
+ -- root <jens@proknx.com>  Fri, 11 Dec 2026 10:00:00 +0100
+
 aragon-ai (2.3.4) stable; urgency=medium
 
   * Aragon System checks now include the Routines service: its state and
