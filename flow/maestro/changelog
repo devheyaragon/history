@@ -1,3 +1,12 @@
+* 2026-12-15
+ - KNX (all-KNX gateway): an AUX device with only an On and an Off command
+   (for example a pump or a table actuator) is now learned by the voice
+   control and can be switched by name ("turn on the pump"). Before, its
+   name was not learned and the command switched all lights of the room
+   instead, with or without Cloud AI.
+ - KNX (all-KNX gateway): device types written in capitals in the gateway
+   description ("AUX" instead of "aux") are now accepted.
+
 * 2026-12-12
  - Voice training: the Maestro now learns new or renamed device names by
    itself, for every gateway (also Jung SVS, Gira, KNX, IKEA, Eisbaer,
