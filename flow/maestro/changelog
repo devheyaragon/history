@@ -6,6 +6,9 @@
    instead, with or without Cloud AI.
  - KNX (all-KNX gateway): device types written in capitals in the gateway
    description ("AUX" instead of "aux") are now accepted.
+ - KNX (all-KNX gateway): status questions about an AUX device ("is the
+   pump on?") are now answered ("Pump is on"). Before, the answer was "I
+   can not find the pump".
 
 * 2026-12-12
  - Voice training: the Maestro now learns new or renamed device names by
