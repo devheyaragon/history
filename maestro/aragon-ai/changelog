@@ -1,3 +1,19 @@
+aragon-ai (2.3.9) stable; urgency=medium
+
+  * Aragon AI chat on a phone: the text box no longer disappears below the
+    browser's bottom bar once the conversation has a few messages.
+  * Aragon AI chat: the page is now sent compressed (about a third of the
+    size), so it opens about three times faster over a slow connection.
+    Before, it could show a white page for up to a minute the first time.
+    The change is active after the next restart of the Maestro.
+  * House control in the chat and through AI assistants: a command or a
+    status question for a room that has no device of that kind (for
+    example the lights of a room without lights) is no longer sent to the
+    Maestro; the answer names the rooms that have one. Before, such a
+    command was reported as done.
+
+ -- root <jens@proknx.com>  Tue, 15 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.3.8) stable; urgency=medium
 
   * Routines: a routine started by a KNX telegram on an on/off address now
