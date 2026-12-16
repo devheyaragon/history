@@ -1,3 +1,14 @@
+aragon-maestro (2.10.5) stable; urgency=low
+
+  * KNX service: when a device is renamed or removed from the device
+    list, its last known state is now removed as well. Before, the old
+    entry stayed and could be offered as a device for automations.
+  * KNX service, device history tool for support: the summary now reads
+    the service's own history file by default, and gives a rate per day
+    only for a history of at least one hour.
+
+ -- root <jens@proknx.com>  Wed, 16 Dec 2026 12:00:00 +0100
+
 aragon-maestro (2.10.4) stable; urgency=medium
 
   * Security improvement: the companion dashboard now asks for the Maestro

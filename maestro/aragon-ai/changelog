@@ -1,3 +1,19 @@
+aragon-ai (2.3.10) stable; urgency=medium
+
+  * Routines: the preview of a routine now also says when the routine runs
+    at most once per day, or waits before it can run again. Before, these
+    settings were saved but not shown in the preview.
+  * Routines: deleting a routine is final; nothing is kept on the Maestro.
+    The chat no longer offers to restore a deleted routine later; it can
+    only save it again in the same conversation.
+  * Aragon System checks (Aragon AI chat and remote support): on a Maestro
+    with the all-KNX gateway, a stopped KNX service is now reported as a
+    problem, because KNX commands cannot be carried out. Before, the checks
+    said the Maestro would switch to the old KNX connection, which the
+    voice application no longer has since its version of 12 December 2026.
+
+ -- root <jens@proknx.com>  Wed, 16 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.3.9) stable; urgency=medium
 
   * Aragon AI chat on a phone: the text box no longer disappears below the
