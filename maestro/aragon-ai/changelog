@@ -1,3 +1,24 @@
+aragon-ai (2.3.12) stable; urgency=low
+
+  * Cloud AI is now called "AI Boost", as on the Maestro page from
+    aragon-maestro 2.10.6. The model button of the Aragon AI Chat shows
+    "AI Boost" or the local AI, in every language. The chat's notes when
+    the API key is refused or the usage limit per minute is reached
+    (English, German, French) and the Aragon System checks use the new
+    name and point to the AI BOOST section of the Maestro page. Settings
+    are kept; nothing else changes.
+
+ -- root <jens@proknx.com>  Thu, 17 Dec 2026 07:52:44 +0100
+
+aragon-ai (2.3.11) stable; urgency=low
+
+  * Routines: for a device whose type is written in capitals in the KNX
+    device list (for example "AUX"), its commands are found under the same
+    device name that aragon-maestro 2.10.6 now uses. Install both together;
+    with an older aragon-maestro such a device is offered without commands.
+
+ -- root <jens@proknx.com>  Wed, 16 Dec 2026 19:00:00 +0100
+
 aragon-ai (2.3.10) stable; urgency=medium
 
   * Routines: the preview of a routine now also says when the routine runs

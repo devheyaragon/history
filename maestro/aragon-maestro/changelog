@@ -1,3 +1,21 @@
+aragon-maestro (2.10.6) stable; urgency=low
+
+  * KNX service: a device whose type is written in capitals in the device
+    list (for example "AUX" in a list edited by hand) is now the same
+    device as one saved from the KNX gateway page ("aux"). Before, saving
+    the device on the page again gave it a new name inside the Maestro, so
+    automations on it stopped working and its history started again.
+  * Maestro page: the "Cloud AI" section is now called "AI Boost" (in
+    English, German and French), with the line "Extra power, when you want
+    it." It works as before: commands the Maestro does not understand itself
+    go to Scaleway in Paris (EU), and all settings, the API key included,
+    are kept. The texts that mention it (Aragon Control MCP, Support access,
+    Troubleshoot, Online voice, Web search, the About page) use the new name.
+  * Install together with aragon-ai 2.3.12, which uses the same name in the
+    Aragon AI Chat and the system checks.
+
+ -- root <jens@proknx.com>  Wed, 16 Dec 2026 19:00:00 +0100
+
 aragon-maestro (2.10.5) stable; urgency=low
 
   * KNX service: when a device is renamed or removed from the device
