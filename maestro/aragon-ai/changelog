@@ -1,3 +1,43 @@
+aragon-ai (2.3.14) stable; urgency=medium
+
+  * Aragon AI Chat and voice questions: who holds an office now (a
+    president, a prime minister, the head of a company, a champion) is
+    answered only from a look-up result, never from the AI's own
+    knowledge, which can be out of date. The AI first looks up the
+    Wikipedia article of the office. Before, "Who is the current
+    president of the United States?" could be answered with a former
+    president.
+  * Wikipedia look-ups: the answer now gets the whole introduction of the
+    article, or its first and last paragraphs when it is long (at most
+    2,600 characters), not only its first paragraph. Articles about an
+    office usually name the current holder at the end of the introduction.
+    With the local AI, answers that use Wikipedia can take somewhat
+    longer, as there is more text to read.
+  * Wikipedia look-ups in another language: an English title asked of
+    another Wikipedia (for example "President of the United States" in
+    German) now finds that Wikipedia's own article through the English
+    one. Before, the closest search result was used, which could be about
+    something else.
+  * Aragon AI Chat with AI Boost: the AI is told today's date, so a search
+    about the present uses the current year.
+  * Routines: a time or sunrise/sunset trigger can run on dates instead of
+    week days ("on 15 and 17 December at 17:00"), at most 31 dates within
+    the next year; one date makes a one-off routine ("today at 17:00").
+    After its last date the routine is paused and shown as finished; it
+    runs again only with new dates.
+  * Routines: a new wait action between two actions ("turn on the light,
+    wait 5 minutes, turn it off"), at most one hour per routine in total.
+    A wait that is running when the Maestro restarts continues afterwards,
+    unless it ended more than 5 minutes before.
+  * Aragon AI Chat: the chat cannot wait between two commands. For "turn
+    on, wait 5 seconds, turn off" it now does the first step and offers a
+    routine with a wait for the rest. Before, it could say that it had
+    waited when it had not.
+  * Existing routines are updated to the new routine version after the
+    install; they keep working as before.
+
+ -- root <jens@proknx.com>  Fri, 18 Dec 2026 13:45:00 +0100
+
 aragon-ai (2.3.13) stable; urgency=low
 
   * Routines: every device of the KNX device list can now be used in a
