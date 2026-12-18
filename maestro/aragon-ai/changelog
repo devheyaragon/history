@@ -1,3 +1,12 @@
+aragon-ai (2.3.13) stable; urgency=low
+
+  * Routines: every device of the KNX device list can now be used in a
+    routine, also one that has not reported a state since the device list
+    was last saved, such as a scene that has not run since then. Before,
+    such a device was refused as unknown until it was used once.
+
+ -- root <jens@proknx.com>  Thu, 17 Dec 2026 19:30:00 +0100
+
 aragon-ai (2.3.12) stable; urgency=low
 
   * Cloud AI is now called "AI Boost", as on the Maestro page from
