@@ -1,3 +1,11 @@
+* 2026-12-19
+ - Routines and your own flows: help calls (declined, accepted, called,
+   no reply), the answers to voice dialogs and the sound event
+   notifications are now also published on MQTT (aragon/helpcall/event,
+   aragon/dialog/answer, aragon/sound/event), so routines and other
+   programs can react to them. Help calls, dialogs and sound events work
+   as before.
+
 * 2026-12-15
  - KNX (all-KNX gateway): an AUX device with only an On and an Off command
    (for example a pump or a table actuator) is now learned by the voice
