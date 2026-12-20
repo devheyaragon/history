@@ -1,3 +1,49 @@
+aragon-ai (2.3.16) stable; urgency=medium
+
+  * Routines: a routine can now ask a yes or no question on a satellite,
+    for example "every evening at 20:00 ask in the office: Have you taken
+    your medicine? If yes say Good, if no say Please take it now, if
+    nobody answers say Don't forget your medicine". What to say after
+    yes, no or no answer is part of the same routine; without these
+    texts nothing is said after the answer. Other actions after an
+    answer (a light, a command, another satellite) are a second routine
+    that starts on that answer. Questions need the Voice Application of
+    2026-12-20 or later.
+  * Routines: a routine can now say a sentence to the Maestro as if it
+    were spoken on a satellite, and the answer is spoken there; for
+    example "when I say Good morning, turn on the kitchen lights, say
+    good morning and then read today's weather forecast". With AI Boost
+    this works for everything a spoken sentence can do: the weather, a
+    look-up, the news, or a command in the language spoken at home.
+    Without AI Boost only the Maestro's own commands work, and the
+    preview says so.
+  * Routines: the preview names the texts said after the answer, and
+    warns when a routine only says something after an answer, as that
+    text belongs in the question.
+  * Voice questions with AI Boost (voice dialogs and help calls): while
+    the Maestro waits for a yes or no, a short reply with a yes or a no in
+    it ("Yes, I have", or a misheard word and "yes") is taken as the
+    answer. Before, such a reply could be taken as noise and the question
+    ended without an answer. Needs the Voice Application of 2026-12-20 or
+    later.
+  * Routines: a voice-language warning now points to the AI Boost page.
+  * Routines: a super scene set to Never is no longer named in the warning
+    about other automations acting on the same devices.
+
+ -- root <jens@proknx.com>  Sun, 20 Dec 2026 18:00:00 +0100
+
+aragon-ai (2.3.15) stable; urgency=medium
+
+  * Routines: a routine can now start when a help call is answered No,
+    answered Yes, or not answered, or when help is being called; for
+    example "when I answer No to the help call, ask me again in 10
+    minutes on the same satellite". It can also start on the answer to
+    a voice dialog question, and on a sound event (Alert, Human,
+    Household or Animal) of the sound event detection. These need the
+    Voice Application of 2026-12-19 or later.
+
+ -- root <jens@proknx.com>  Sat, 19 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.3.14) stable; urgency=medium
 
   * Aragon AI Chat and voice questions: who holds an office now (a
