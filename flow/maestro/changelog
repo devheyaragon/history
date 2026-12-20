@@ -1,3 +1,19 @@
+* 2026-12-20
+ - Voice dialogs (questions asked by routines or your own flows): a yes
+   or no that only the AI speech recognition understood is now taken as
+   the answer to the question. Before, the answer was lost and reported
+   as no reply. Help calls already worked this way.
+ - Voice dialogs and help calls: while the Maestro waits for a yes or no,
+   a sentence without a yes or no (for example a word heard in background
+   noise) is no longer carried out as a command. The question then ends
+   as no reply.
+ - Voice dialogs: a question can now be asked without the standard reply
+   after yes or no (only its own texts are spoken), and it can have a text
+   for no answer. Texts with quotes work now.
+ - Voice dialogs and help calls with AI Boost: while the Maestro waits for
+   a yes or no, a short reply with a yes or a no in it ("Yes, I have",
+   or a misheard word and "yes") is taken as the answer.
+
 * 2026-12-19
  - Routines and your own flows: help calls (declined, accepted, called,
    no reply), the answers to voice dialogs and the sound event
