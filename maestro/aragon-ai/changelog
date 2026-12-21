@@ -1,3 +1,17 @@
+aragon-ai (2.3.17) stable; urgency=low
+
+  * Routines: a routine asked for in another language than the Maestro's
+    (for example German, French or Spanish) now keeps its name, its text
+    and a sentence for the AI (such as a weather question) in that
+    language. Before, the chat sometimes wrote them in English. Commands
+    for the Maestro are still checked in the Maestro's own language.
+  * Aragon AI Chat: "turn on the light and say good morning" ("dis
+    bonjour", "sag Guten Morgen") no longer starts a scene named after
+    the words. The chat writes the words in its answer and can offer a
+    routine that says them in a room.
+
+ -- root <jens@proknx.com>  Mon, 21 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.3.16) stable; urgency=medium
 
   * Routines: a routine can now ask a yes or no question on a satellite,
