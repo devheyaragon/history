@@ -1,3 +1,39 @@
+aragon-ai (2.3.19) stable; urgency=medium
+
+  * Routines: the routines in the Aragon AI Chat are now built by
+    deepseek-v4.1-flash-1214 (reasoning low) instead of
+    deepseek-v4-flash-0731. In tests in nine languages it answered in the
+    user's language more often, gave every routine the right language and
+    never saved without a yes.
+  * Routines: when a request leaves out when or which devices, for example
+    "turn on the lights in the morning", the chat now asks before it
+    prepares a routine, instead of choosing a time, the days or all lights
+    itself. Morning and evening are always asked, as they follow the
+    household's day, not the sun. A complete request still goes straight
+    to the preview.
+  * Routines: new condition day or night, from the sun times of the
+    location set for ha-rules. "At night" and "when it is dark" mean
+    between sunset and sunrise, or between dusk and dawn when asked for,
+    optionally moved by up to 120 minutes; "during the day" is the rest.
+    The preview names the times ("only at night (between sunset and
+    sunrise)"). This is not the daytime and nighttime of the super scenes,
+    which are fixed clock times.
+  * Routines: saved routines are rebuilt once with the new blocks the next
+    time the chat lists, reads or saves routines; they keep their settings.
+
+ -- root <jens@proknx.com>  Tue, 22 Dec 2026 15:00:00 +0100
+
+aragon-ai (2.3.18) stable; urgency=low
+
+  * Aragon AI Chat: the description of the scene command now says that
+    words to be said ("say good morning", "dis bonjour", "sag Guten
+    Morgen") are not a scene, so the chat no longer tries to start a
+    scene with that name.
+  * Aragon AI Chat: when a scene name is not known, the chat is told the
+    scenes of that room, so it no longer lists scenes that do not exist.
+
+ -- root <jens@proknx.com>  Mon, 21 Dec 2026 13:00:00 +0100
+
 aragon-ai (2.3.17) stable; urgency=low
 
   * Routines: a routine asked for in another language than the Maestro's
