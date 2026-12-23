@@ -1,3 +1,22 @@
+aragon-ai (2.3.20) stable; urgency=medium
+
+  * Routines: the device list for routines now gives the type of each
+    device value (on/off, number or text). The preview turns 1/0 or on/off
+    into true/false for an on/off value, such as a window contact, and
+    reports a value of the wrong type. Before, a routine waiting for a
+    window contact to become 1 was saved but never ran.
+  * Routines: routines saved with 1 or 0 for an on/off value now run as
+    well. They are rebuilt once with the new blocks the next time the chat
+    lists, reads or saves routines; they keep their settings.
+  * Routines: a routine for one day or a few dates can now delete itself
+    after its last date. When such a routine is saved, the chat asks
+    whether it should delete itself or stay in the list as finished
+    (paused), as before. The preview shows the choice.
+  * Aragon AI Chat: links to the Aragon guides are given exactly as the
+    guide search finds them, without an added section.
+
+ -- root <jens@proknx.com>  Tue, 22 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.3.19) stable; urgency=medium
 
   * Routines: the routines in the Aragon AI Chat are now built by
