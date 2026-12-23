@@ -1,3 +1,14 @@
+aragon-ai (2.3.21) stable; urgency=medium
+
+  * Routines: a routine that uses the sun times or the state of a device
+    now gets them as soon as it is saved, also when another routine
+    already uses them. Before, such a routine waited for the next sun
+    times (after midnight) or the next change of the device, so a second
+    routine with "only during the day" or "only at night" could miss its
+    first run.
+
+ -- root <jens@proknx.com>  Wed, 23 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.3.20) stable; urgency=medium
 
   * Routines: the device list for routines now gives the type of each
