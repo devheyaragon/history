@@ -1,3 +1,34 @@
+aragon-ai (2.3.22) stable; urgency=medium
+
+  * Routines: a routine can now start when the wake word is heard on a
+    satellite, or on any satellite, before the command is spoken.
+  * Routines: a routine can wait until the conversation on a satellite is
+    over, at most a set time (one minute if nothing is said), instead of a
+    fixed number of seconds. For example: when the wake word is heard in
+    the living room, turn the music down, wait until the conversation is
+    over, then turn it up again. The routine goes on after the answer has
+    been spoken, also when AI Boost needs a few seconds for it. This wait
+    needs the Voice Application of 2026-12-24 or later; the preview says
+    so when an older one is installed.
+  * Routines: the preview suggests waiting for the end of the conversation
+    when a wake word routine uses a fixed wait, and warns when it speaks on
+    the satellite before the user has said the command.
+  * Routines: a new condition holds when at least one of several devices is
+    in a state, for example "if any window is open".
+  * Routines: a spoken text can name the devices that are in a state, for
+    example "Still open: the kitchen window and the bedroom door." The
+    chat writes the names and the joining word in the language of the
+    text; when none is in the state, nothing is said, or a text of your
+    choice.
+  * Routines: saved routines are rebuilt once with the new blocks the next
+    time the chat lists, reads or saves routines; they keep their settings.
+  * Weather: when the weather service answers with a passing server error,
+    it is asked once more. If it still does not answer, the Maestro now
+    says that the weather service is not answering, instead of "Sorry, I
+    could not do that."
+
+ -- root <jens@proknx.com>  Thu, 24 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.3.21) stable; urgency=medium
 
   * Routines: a routine that uses the sun times or the state of a device
