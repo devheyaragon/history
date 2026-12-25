@@ -1,3 +1,21 @@
+aragon-ai (2.3.23) stable; urgency=medium
+
+  * Routines: a routine can now remember how a KNX device was and set it
+    back later: the brightness of a dimmer, the position of a shutter, the
+    target temperature, or on and off. For example: when the wake word is
+    heard, dim the light, wait until the conversation is over, then set it
+    back to how it was. Or, with two routines: when the window opens, set
+    the heating to 7 degrees; when it closes, back to the temperature
+    before.
+  * Routines: a device that you change yourself in the meantime stays as you
+    set it. Heating is always set back, so that it does not stay at the
+    low temperature. You can ask for the other behaviour; the preview says
+    which one applies.
+  * Routines: saved routines are rebuilt once with the new blocks the next
+    time the chat lists, reads or saves routines; they keep their settings.
+
+ -- root <jens@proknx.com>  Fri, 25 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.3.22) stable; urgency=medium
 
   * Routines: a routine can now start when the wake word is heard on a
