@@ -1,3 +1,9 @@
+* 2026-12-24
+ - Routines and your own flows: the end of a conversation with a satellite
+   is now published on MQTT (aragon/voice/turn). It comes after the answer
+   has been spoken, also when the AI needs a few seconds for it, or when
+   it is clear that nothing will be said.
+
 * 2026-12-20
  - Voice dialogs (questions asked by routines or your own flows): a yes
    or no that only the AI speech recognition understood is now taken as
