@@ -1,3 +1,32 @@
+aragon-maestro (2.11.0) stable; urgency=medium
+
+  * New: alarm service. It sends alarms to the phones of your contacts
+    through the Pushover app: help calls, water and other KNX sensors, a
+    long absence, and alarms from Routines. An emergency sounds again and
+    again, less often with time, for about 6 hours or until somebody
+    confirms it. The other contacts then see who confirmed.
+  * Alarm service: contacts can also get a copy by email, sent from your
+    own Gmail account. Routines can send emails, for example a daily report
+    on the Maestro.
+  * The alarm service is off until it is set up with your own Pushover
+    account. There is no settings page for it yet: it is set up in a
+    configuration file on the Maestro.
+  * Install together with aragon-ai 2.3.26, which brings alarms and emails
+    to Routines.
+
+ -- root <jens@proknx.com>  Sun, 27 Dec 2026 18:30:00 +0100
+
+aragon-maestro (2.10.7) stable; urgency=medium
+
+  * KNX service: when the Maestro starts before its network connection is
+    ready (for example after a night-time restart), the service now keeps
+    trying to connect to the KNX IP interface and connects as soon as the
+    network is there. Before, it stopped trying and stayed at
+    "connecting" until the service was restarted or the package was
+    installed again.
+
+ -- root <jens@proknx.com>  Fri, 18 Dec 2026 14:00:00 +0100
+
 aragon-maestro (2.10.6) stable; urgency=low
 
   * KNX service: a device whose type is written in capitals in the device

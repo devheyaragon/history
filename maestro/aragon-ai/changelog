@@ -1,3 +1,60 @@
+aragon-ai (2.3.26) stable; urgency=medium
+
+  * Routines: a routine can now send an alarm to the phones of your
+    contacts, for example "when a water leakage is detected, send an
+    emergency alarm". An emergency alarm sounds again until somebody
+    confirms it.
+  * Routines: a routine can now send an email, with a text of your own or
+    with a report on the Maestro, for example "every day at 6:00, send an
+    email with a report of any issues". The report is a summary, or
+    detailed if you ask for it.
+  * Alarms and emails need the new alarm service of aragon-maestro 2.11.0,
+    set up with your contacts. Without it, the preview of the routine says
+    so.
+  * System report and troubleshooting: they now give the location set on
+    the Maestro page (city and country), and warn when none is set, because
+    sunrise and sunset times cannot be calculated without it.
+  * System check: it now includes the alarm service, and warns about a
+    mistake in its settings or when alarms or emails cannot be sent.
+  * Routines: saved routines are rebuilt once with the new blocks the next
+    time the chat lists, reads or saves routines; they keep their settings.
+
+ -- root <jens@proknx.com>  Sun, 27 Dec 2026 18:00:00 +0100
+
+aragon-ai (2.3.25) stable; urgency=medium
+
+  * Routines: a routine can now run at a random time between two times, a
+    new one every day, for example lights that make the house look lived
+    in while you are away.
+  * Routines: a routine can run for a period, for example for the next two
+    weeks or until 15 January, every day or on chosen weekdays. After the
+    last day it is kept as finished or deletes itself.
+  * Routines: a wait between actions can now last up to 12 hours (before:
+    one hour), for example "turn off the lights 3 hours later".
+  * Routines: a routine can count, for example how often the front door
+    opens, and another one can say the number: "Front door openings today:
+    5." The count starts at 0 again every midnight.
+  * Routines: saved routines are rebuilt once with the new blocks the next
+    time the chat lists, reads or saves routines; they keep their settings.
+
+ -- root <jens@proknx.com>  Sun, 27 Dec 2026 12:00:00 +0100
+
+aragon-ai (2.3.24) stable; urgency=medium
+
+  * Chat: two chats open at the same time in the same browser no longer
+    block each other. Each chat page kept five connections to the Maestro
+    open, and a browser allows only six for all its tabs together, so both
+    chats stayed on "Processing...".
+  * Routines: a shutter that is still moving when a routine sets it back
+    now goes back. Before, a position reported on the way could be taken
+    for a change by someone else, and the shutter stayed there. A shutter
+    that you move yourself more than 2 minutes after the routine did still
+    stays as you set it.
+  * Routines: saved routines are rebuilt once with the new blocks the next
+    time the chat lists, reads or saves routines; they keep their settings.
+
+ -- root <jens@proknx.com>  Sat, 26 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.3.23) stable; urgency=medium
 
   * Routines: a routine can now remember how a KNX device was and set it
