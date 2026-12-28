@@ -1,3 +1,20 @@
+aragon-maestro (2.11.1) stable; urgency=medium
+
+  * Remote Connection: when it is switched on but has no connection to
+    Tailscale, for example because the Internet is down, the Maestro page
+    now says "Enabled, waiting for connection" and shows by itself when the
+    connection is back. Before, it said "Disabled" after a restart without
+    Internet, and still "Enabled" when the Internet was lost later.
+  * Remote Connection: in this state the button is now "Try again now". It
+    connects to Tailscale again and says when there is still no connection.
+    Before, "Enable Remote Connection" did nothing and gave no message.
+  * Remote Connection: subnets saved while it is switched on are now sent to
+    Tailscale at once, and the connection stays up. Before, the page said
+    that the connection was restarted, but the new subnets were not used.
+    An address that is not a valid network is now refused with a message.
+
+ -- root <jens@proknx.com>  Mon, 28 Dec 2026 12:00:00 +0100
+
 aragon-maestro (2.11.0) stable; urgency=medium
 
   * New: alarm service. It sends alarms to the phones of your contacts
