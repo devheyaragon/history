@@ -1,3 +1,24 @@
+aragon-maestro (2.13.2) stable; urgency=low
+
+  * Maestro page, updates of Aragon, the operating system and Node-RED: the
+    line at the top now stays until the update has ended, also when the
+    Maestro page restarts or is loaded again meanwhile. Before, it disappeared
+    when aragon-maestro itself was updated, while other packages were still
+    being installed. The button that was pressed shows it too.
+  * At the end of an update, a message says that it is complete, or that it
+    ended with an error, with a button for the log. Before, a failed update was
+    also called complete, and the Node-RED update showed nothing at all.
+  * No more warnings during an update that looked like errors.
+  * During an update, Reboot, Power-off, Reset Node-RED and the other updates
+    cannot be started. The Node-RED update no longer runs at the same time as
+    another update.
+  * Node-RED update: the dialog says that voice commands, rules and routines do
+    not work meanwhile. Without the latest version from the Internet the update
+    is not started, because the warning for a version that is not tested needs
+    it.
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 19:00:00 +0100
+
 aragon-maestro (2.13.1) stable; urgency=low
 
   * Satellites: other devices on the network, for example robot vacuum
