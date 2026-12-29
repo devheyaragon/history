@@ -1,3 +1,43 @@
+aragon-maestro (2.13.1) stable; urgency=low
+
+  * Satellites: other devices on the network, for example robot vacuum
+    cleaners, are no longer listed as satellites. Before, every device that
+    answered the search for satellites was added to the list. The search now
+    accepts only the answer of an Aragon satellite.
+  * Maestro page, Satellites: the satellites found are listed with their room
+    and address, each with a button for its settings. Before, only the
+    addresses were shown. A satellite is marked in yellow when no room is
+    assigned, when another satellite has the same room, when its room is not
+    in the list of rooms of the gateway, or when it does not answer. The
+    Overview shows it too, for example "5 found, 1 without a room".
+  * Satellite settings: a room that is not in the list of rooms is kept when
+    the settings are saved. Before, it was replaced by "Default".
+  * Overview: no more "No device found" by mistake when a search for
+    satellites was already running.
+  * Maestro page, Help: the troubleshooting steps are in the order to try
+    them, with clearer texts. The voice command shown for a restart of the
+    Maestro and all satellites is now "restart the system".
+  * Maestro page, Voices: the voice of the language spoken at home is now
+    here, with the other voices. The language itself is still chosen under
+    "AI Boost".
+  * Maestro page: the address for finding the Maestro from another device,
+    find.heyaragon.com, is now under "System", "Network".
+  * Sound Events: a room can be switched on again. Before, this was not
+    possible while another switch of the page was on, for example the one of
+    AI Boost.
+  * "Forget settings" clears only the settings of the gateways, as it says.
+    Before, "Rapid or thoughtful", the confidence threshold and the subnets of
+    the remote connection were lost too.
+  * Maestro page, Help: the list of voice commands now also shows commands for
+    heating, weather, time, music and status questions. Examples that Aragon
+    did not understand are replaced. The same for the examples of rules.
+  * Fine-tune Recognition: the text says what happens below the threshold,
+    also with AI Boost, and names the default value (0.95).
+  * Maestro page: texts of all pages and dialogs reviewed in English, German
+    and French. Wrong places, outdated links and mistakes are corrected.
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 17:00:00 +0100
+
 aragon-maestro (2.13.0) stable; urgency=medium
 
   * Maestro page: the page "About & Updates" is now part of the new layout.
