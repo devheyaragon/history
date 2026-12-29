@@ -1,3 +1,21 @@
+aragon-ai (2.3.28) stable; urgency=medium
+
+  * Home automation rules: a typed command with "ß", "Rollläden", "%" or "°"
+    is now understood, for example "Schließe alle Rollläden um 22 Uhr" or
+    "Set the lights in the living room to 50% at sunset". Before, such a rule
+    could be saved, but did nothing. Rules saved earlier work without a
+    change.
+  * Home automation rules: "Validate" now shows a warning when Aragon does
+    not fully understand the command of a rule. Before, only "Test" in the
+    list of rules showed it.
+  * Routines: the note about a missing voice now names the page "Voices" of
+    the Maestro page.
+  * Online voice: the Maestro now uses the new internet address of
+    KugelAudio, which is called elbic since a change of its name. The API key
+    and the chosen voices stay; the texts still go to its servers in the EU.
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.3.27) stable; urgency=medium
 
   * Location: the Maestro now remembers that a location was saved on the
