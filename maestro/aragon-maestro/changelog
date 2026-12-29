@@ -1,3 +1,64 @@
+aragon-maestro (2.13.0) stable; urgency=medium
+
+  * Maestro page: the page "About & Updates" is now part of the new layout.
+    Versions and updates are under "System", the type of gateway under
+    "Gateway and devices", the time under "Location and time", and the
+    language of the voice commands under "Recognition". The licences are
+    linked at the bottom of every page.
+  * Maestro page: the Overview shows when a new version is available, and the
+    language of the voice commands.
+  * Language of the voice commands: it can now be chosen directly. Before, it
+    was always the language of the page at the moment of the installation, so
+    an update could change it by accident. The dialog about different
+    languages no longer appears at every visit; the page says where a text
+    has to be written in the language of the voice commands.
+  * Super Scenes: a "%" in a command is now written out in the language of the
+    voice commands. Before, it was the language of the page, and the command
+    was not understood when the two were different.
+  * Maestro page: opened for the first time in a browser, it is shown in the
+    language of the browser instead of always in English.
+  * Automations: while AI Boost is on, the page recommends the routines in the
+    AI Chat and opens the chat. Super Scenes and rules keep working.
+  * Aragon Control MCP: the page says that the Aragon AI Chat can control the
+    home too, without any further setup when AI Boost is on.
+  * Location: some Maestros were delivered with Valbonne, France as their
+    location. The page now asks to check it. Without a location, the page no
+    longer opens a dialog that cannot be closed (needs aragon-ai 2.3.27).
+  * Maestro page: more links to the guides. The button "Install Doc Server",
+    which had no function any more, is gone: the guides are already installed
+    and are updated every night.
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 16:00:00 +0100
+
+aragon-maestro (2.12.0) stable; urgency=medium
+
+  * Maestro page: new layout. The menu is now at the left and the page shows
+    one subject at a time, over the full width of the screen, instead of one
+    long page. On a computer the menu can be folded to icons. On a phone it
+    is hidden and opens with the menu button.
+  * Maestro page: a new Overview shows at a glance the state of the gateway,
+    the satellites, the location, AI Boost, the online voice, web search,
+    Aragon Control MCP, Remote Connection and Remote support. Each one is a
+    link to its settings.
+  * Maestro page: all settings and buttons are still there, but some have
+    moved. The location is now under "Location and time" instead of the home
+    automation rules, because the weather and the routines use it too.
+    Restart, log files, Node-RED and Netdata are under "System", and
+    Troubleshoot, the voice commands and the guides under "Help". The Aragon
+    AI Chat is always in the line at the top.
+  * Maestro page: while new words are trained or the voice app restarts, a
+    line at the top says so on every page.
+  * Maestro page: a warning is now shown once, at the top. Before, it was
+    repeated in many places and replaced other notices until the page was
+    loaded again.
+  * Maestro page: the text about privacy now says what is sent, and to whom,
+    when AI Boost or the online voice is on. Before, it described only a
+    Maestro without these services.
+  * Maestro page: when the login has expired, the page you were on opens
+    again after you log in. Buttons are larger on phones and tablets.
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 10:00:00 +0100
+
 aragon-maestro (2.11.1) stable; urgency=medium
 
   * Remote Connection: when it is switched on but has no connection to

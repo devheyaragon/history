@@ -1,3 +1,15 @@
+aragon-ai (2.3.27) stable; urgency=medium
+
+  * Location: the Maestro now remembers that a location was saved on the
+    Maestro page. Some Maestros were delivered with Valbonne, France as their
+    location; the page of aragon-maestro 2.13.0 asks to check it until it is
+    confirmed or changed.
+  * Setup help and system report in the chat: they now use the names of the
+    new layout of the Maestro page, for example "System, Versions and
+    updates" instead of "ABOUT".
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 16:00:00 +0100
+
 aragon-ai (2.3.26) stable; urgency=medium
 
   * Routines: a routine can now send an alarm to the phones of your
