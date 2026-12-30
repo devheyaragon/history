@@ -1,3 +1,27 @@
+aragon-maestro (2.15.0) stable; urgency=low
+
+  * New on the page Gateway and devices: KNX interface, for homes whose gateway
+    is not all-KNX. With the IP address of a KNX IP interface the Maestro hears
+    KNX directly, next to the gateway: KNX sensors can raise alarms. The
+    address may be the same as that of the gateway. The page shows whether the
+    interface is connected, and why not. Before, this had to be set up in
+    Node-RED. With the all-KNX gateway nothing changes and the card is not
+    shown.
+  * Page Alarms: KNX sensors, for example water or smoke sensors, are now set
+    up on the page: name, group address, value of the alarm and priority. "Read
+    value" shows what the sensor reports now. Before, they had to be entered in
+    the settings file on the Maestro; sensors that are already there are kept.
+  * Page Alarms: email addresses that routines may write to, besides the
+    contacts, are also set up on the page.
+  * Overview: the KNX interface has a tile of its own, and the tile Alarms
+    warns when KNX is not connected and the KNX sensors cannot raise an alarm.
+  * Page Alarms: a mistake in the settings file is shown as such. Before, the
+    page said that the alarm service is not responding.
+  * KNX service: with a gateway that is not all-KNX it takes its connection from
+    the Maestro page only, no longer from the voice application.
+
+ -- root <jens@proknx.com>  Wed, 30 Dec 2026 17:00:00 +0100
+
 aragon-maestro (2.14.2) stable; urgency=low
 
   * KNX service: after a restart or an update, the state of a device that has
