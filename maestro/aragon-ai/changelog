@@ -1,3 +1,13 @@
+aragon-ai (2.3.30) stable; urgency=low
+
+  * With AI Boost on: after the answer "The assistant is warming up", the
+    on-board AI now gets ready in the background, which takes a few minutes.
+    Before, it only went on with each new question, so it had to be asked
+    three or four times. A question while it gets ready is now answered at
+    once with the same sentence, not after a minute.
+
+ -- root <jens@proknx.com>  Wed, 30 Dec 2026 14:00:00 +0100
+
 aragon-ai (2.3.29) stable; urgency=low
 
   * With AI Boost on, the on-board AI is only used when the AI service does not
