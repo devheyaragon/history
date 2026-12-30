@@ -1,3 +1,15 @@
+* 2026-12-30
+ - SerpApi (Google search) removed, with its dashboard pages "SERPAPI Key"
+   and "LOCATIONS" (home and work location). Weather questions are always
+   answered by the Maestro's own weather service, no key is needed. A
+   SerpApi key entered before is no longer used.
+ - The voice control now learns the town set on the Maestro page
+   ("Location and time") for "weather in ...", from the next training on.
+   Before, it learned the towns of the dashboard, Valbonne and Cannes when
+   nothing was entered there.
+ - The dashboard page "GDF Editor" (all-KNX gateway) and the sound event
+   charts are unchanged.
+
 * 2026-12-24
  - Routines and your own flows: the end of a conversation with a satellite
    is now published on MQTT (aragon/voice/turn). It comes after the answer
