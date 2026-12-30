@@ -1,3 +1,13 @@
+aragon-maestro (2.15.1) stable; urgency=low
+
+  * Page Gateway and devices, KNX interface: after a change the card says
+    "Connecting" until the KNX service has started again. Before, it said for
+    some seconds that the KNX service on the Maestro is not running.
+  * Page Alarms: the message after a change no longer touches the button above
+    it.
+
+ -- root <jens@proknx.com>  Wed, 30 Dec 2026 18:00:00 +0100
+
 aragon-maestro (2.15.0) stable; urgency=low
 
   * New on the page Gateway and devices: KNX interface, for homes whose gateway

@@ -1,3 +1,18 @@
+aragon-ai (2.3.32) stable; urgency=low
+
+  * Routines: a routine for a KNX group address ("when group address 1/5/4
+    receives 1 ...") now runs only when a value is written to the address.
+    Before, it also ran when the address was only read, mostly twice: for
+    example when the Maestro connected to KNX, or with "Read value" on the page
+    Alarms. Saved routines are renewed after the update.
+  * Routines: when KNX is not connected, the preview of a routine for a group
+    address says that it does not run until then, and what is missing.
+  * Report on the Maestro (health check, daily email, AI assistants): with a KNX
+    interface next to a gateway that is not all-KNX, it now says when this
+    interface is not connected or the KNX service is not running.
+
+ -- root <jens@proknx.com>  Wed, 30 Dec 2026 18:00:00 +0100
+
 aragon-ai (2.3.31) stable; urgency=low
 
   * Updates are several minutes shorter: a program library that the home
