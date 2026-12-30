@@ -1,3 +1,35 @@
+aragon-maestro (2.14.1) stable; urgency=low
+
+  * Overview: after an update or a restart, the tile Alarms no longer says that
+    the alarm service is not running while the service is in fact running. The
+    page was there before the service and did not look again. It now follows
+    the service.
+  * Page Alarms: its layout was missing in the package (the green and red marks
+    at the check of the settings, the numbers of the set-up steps, the buttons
+    of the contacts at the right).
+
+ -- root <jens@proknx.com>  Wed, 30 Dec 2026 09:00:00 +0100
+
+aragon-maestro (2.14.0) stable; urgency=low
+
+  * New page Alarms: the alarm service, which sends alarms to the phones of
+    chosen people through Pushover and repeats an emergency until somebody
+    confirms it, is now set up on the Maestro page. Before, its settings file
+    had to be edited on the Maestro. The page has the contacts, the accounts of
+    Pushover and Gmail, the priority of each kind of alarm, a check of the
+    settings, a test message and a test emergency, and the last alarms with
+    who confirmed them. The Overview shows whether alarms are sent. In English,
+    German and French.
+  * Pushover codes and the Gmail app password are only entered on the page: it
+    never shows them again, only that they are set.
+  * KNX sensors that raise an alarm stay in the settings file for now; the page
+    keeps them.
+  * Node-RED update: the Maestro page no longer shows warnings such as "Is the
+    application flow installed?" when it is opened or loaded again during the
+    update.
+
+ -- root <jens@proknx.com>  Tue, 29 Dec 2026 21:00:00 +0100
+
 aragon-maestro (2.13.2) stable; urgency=low
 
   * Maestro page, updates of Aragon, the operating system and Node-RED: the
