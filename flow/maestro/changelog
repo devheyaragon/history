@@ -7,6 +7,9 @@
    ("Location and time") for "weather in ...", from the next training on.
    Before, it learned the towns of the dashboard, Valbonne and Cannes when
    nothing was entered there.
+ - Weather questions with "morning" or, in German, "die nächsten Tage" are
+   now answered within seconds (the next three days for the latter). Before,
+   they went to the on-board AI, which needs much longer and could time out.
  - The dashboard page "GDF Editor" (all-KNX gateway) and the sound event
    charts are unchanged.
 

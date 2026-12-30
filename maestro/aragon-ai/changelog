@@ -1,3 +1,13 @@
+aragon-ai (2.3.29) stable; urgency=low
+
+  * With AI Boost on, the on-board AI is only used when the AI service does not
+    answer, and its first answer after a restart takes a few minutes. A
+    question during that time is now answered with "The assistant is warming
+    up. Please try again in a moment." Before, the answer was "the request
+    timed out".
+
+ -- root <jens@proknx.com>  Wed, 30 Dec 2026 12:00:00 +0100
+
 aragon-ai (2.3.28) stable; urgency=medium
 
   * Home automation rules: a typed command with "ß", "Rollläden", "%" or "°"
