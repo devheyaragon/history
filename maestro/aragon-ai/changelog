@@ -1,3 +1,21 @@
+aragon-ai (2.3.34) stable; urgency=low
+
+  * Report on the Maestro (health check, daily email, AI assistants): the
+    warning about the gateway now also comes when an all-KNX gateway has no
+    address but still its list of devices, and when the installed Voice
+    Application is the one of another gateway.
+
+ -- root <jens@proknx.com>  Thu, 31 Dec 2026 10:00:00 +0100
+
+aragon-ai (2.3.33) stable; urgency=low
+
+  * Report on the Maestro (health check, daily email, AI assistants): it now
+    warns when the gateway is not connected or has no address. Before, only the
+    Overview of the Maestro page and a direct question showed it. In a home that
+    Aragon controls without a gateway address, this is not a warning.
+
+ -- root <jens@proknx.com>  Thu, 31 Dec 2026 09:00:00 +0100
+
 aragon-ai (2.3.32) stable; urgency=low
 
   * Routines: a routine for a KNX group address ("when group address 1/5/4
