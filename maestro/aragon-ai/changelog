@@ -1,3 +1,17 @@
+aragon-ai (2.3.36) stable; urgency=low
+
+  * Aragon AI Chat: "Check my installation" starts with a check of the Maestro
+    again. In a home without devices it began with the list of scenes since
+    2.3.35, and the answer was less complete.
+  * Aragon AI Chat: the answer to "What can you do?" keeps to the examples that
+    fit the home, in the language of the question. Before, it sometimes added
+    others, once with a wrong room name.
+  * Aragon AI Chat: a short question in English, such as "Troubleshoot my
+    installation", is answered in English only. Before, parts of the answer
+    could be in another language.
+
+ -- root <jens@proknx.com>  Thu, 31 Dec 2026 13:00:00 +0100
+
 aragon-ai (2.3.35) stable; urgency=low
 
   * Aragon AI Chat, start page: it now shows examples of what you can write,
