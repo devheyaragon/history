@@ -1,3 +1,14 @@
+aragon-maestro (2.15.2) stable; urgency=low
+
+  * The Aragon AI Chat opens in the language of the Maestro page, with examples
+    that fit the button: control of the home, routines, or finding out what is
+    wrong. This needs aragon-ai 2.3.35; with an older version the chat opens as
+    before.
+  * Page AI assistants: the text on the chat says that with AI Boost you can
+    write in your own language.
+
+ -- root <jens@proknx.com>  Thu, 31 Dec 2026 12:00:00 +0100
+
 aragon-maestro (2.15.1) stable; urgency=low
 
   * Page Gateway and devices, KNX interface: after a change the card says
