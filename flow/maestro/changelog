@@ -1,3 +1,8 @@
+* 2026-12-31
+ - all-KNX gateway: when the KNX address was emptied and the same address
+   entered again, the Maestro page stayed at "Connecting" although KNX was
+   connected. Corrected.
+
 * 2026-12-30
  - SerpApi (Google search) removed, with its dashboard pages "SERPAPI Key"
    and "LOCATIONS" (home and work location). Weather questions are always
