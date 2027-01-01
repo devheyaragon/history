@@ -1,3 +1,34 @@
+aragon-ai (2.3.39) stable; urgency=low
+
+  * Aragon AI Chat, start page in the language spoken at home (setting of AI
+    Boost), new: Lithuanian, Estonian, Latvian, Polish, Swedish, Danish,
+    Norwegian, Finnish, Icelandic, Italian, Spanish, Dutch and Arabic. Before,
+    only English, German and French. A link changes to the language of the
+    Maestro page; the choice is kept on the device.
+  * Aragon AI Chat, new: buttons for the answer. When the chat asks for the
+    room, a click on a room answers; after the preview of a routine, one click
+    saves it or not.
+  * Aragon AI Chat, start page: "What can you do?" shows the answer at once,
+    without asking the AI.
+  * Aragon AI Chat, start page: a note when the gateway has no address or is
+    not connected, with a button for a check of the installation.
+  * Aragon AI Chat: a room name or a yes as an answer no longer changes the
+    language of the chat. Before, "Living Room" in a German chat could bring an
+    answer in English.
+
+ -- root <jens@proknx.com>  Fri, 01 Jan 2027 16:00:00 +0100
+
+aragon-ai (2.3.38) stable; urgency=low
+
+  * Aragon Routines, new: "When a light goes on in the kitchen, ..." and "When
+    all lights in the kitchen are off, ...", without naming a lamp. The routine
+    runs once, for the first light that goes on or the last one that goes off,
+    whoever switched it. Lights added to the room later are included. This
+    needs the all-KNX gateway and aragon-maestro 2.16.0; without them the
+    preview says why the routine cannot run. Saved routines do not change.
+
+ -- root <jens@proknx.com>  Fri, 01 Jan 2027 12:00:00 +0100
+
 aragon-ai (2.3.37) stable; urgency=low
 
   * Aragon AI Chat: "Turn on the light" without a room: the chat now asks which
