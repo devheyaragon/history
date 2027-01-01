@@ -1,3 +1,13 @@
+aragon-maestro (2.16.0) stable; urgency=low
+
+  * KNX service: every light and dimmer now reports "on" or "off" and, a dimmer,
+    its brightness in the same words, whatever its entries in the device list
+    are called. Aragon Routines use this for "when a light goes on in the
+    kitchen" (aragon-ai 2.3.38). What the service reported before stays as it
+    was.
+
+ -- root <jens@proknx.com>  Fri, 01 Jan 2027 12:00:00 +0100
+
 aragon-maestro (2.15.2) stable; urgency=low
 
   * The Aragon AI Chat opens in the language of the Maestro page, with examples
