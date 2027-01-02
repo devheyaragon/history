@@ -1,3 +1,18 @@
+* 2027-01-02
+ - Tab HOOKS: groups that are no longer used, or that routines or the
+   Maestro page now cover, are removed: Voice dialog configurator, Custom
+   media control, Theben panic scene, Say: training has completed, Hey
+   Aragon, wake up, 'Listen' and see how it works, Say something, Sample -
+   stop music, Generic gateway. Routines, voice dialogs and the voice
+   commands work as before. A copy in a tab of your own stays.
+ - Help call: the buttons to switch the voice command off and on are
+   removed. It is now left out on the Maestro page, when the voice assistant
+   is installed; the group HELP CALL explains how. The help wake word, fall
+   sensors and buttons work as before.
+ - Help calls: the message to the alarm service and to routines is now sent
+   with a confirmation of receipt (MQTT QoS 1).
+ - The Generic Gateway gets no new versions.
+
 * 2026-12-31
  - all-KNX gateway: when the KNX address was emptied and the same address
    entered again, the Maestro page stayed at "Connecting" although KNX was
