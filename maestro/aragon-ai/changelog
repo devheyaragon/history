@@ -1,3 +1,16 @@
+aragon-ai (2.3.40) stable; urgency=low
+
+  * Aragon AI Chat: "Close the shutters" without a room: the chat now asks
+    which room, as it does for the lights. Before, it could close the shutters
+    of the whole house. "Close all the shutters" still means the whole house.
+  * Aragon AI Chat: "What is the temperature in the kitchen?" now reads the
+    temperature sensor of the room first. Before, the chat could answer that
+    the room has no thermostat.
+  * Aragon AI Chat: each request to the AI service is about a quarter smaller,
+    so a question costs less.
+
+ -- root <jens@proknx.com>  Sat, 02 Jan 2027 09:00:00 +0100
+
 aragon-ai (2.3.39) stable; urgency=low
 
   * Aragon AI Chat, start page in the language spoken at home (setting of AI
